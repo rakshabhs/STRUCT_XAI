@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+torch-geometric
+scikit-learn
+matplotlib
+networkx
+google-genai
+streamlit
+plotly
